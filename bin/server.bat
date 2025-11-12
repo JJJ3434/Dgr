@@ -1,0 +1,1 @@
+"/home/jjj/.julia/juliaup/julia-1.12.1+0.x64.linux.gnu/bin/julia" --color=yes --depwarn=no --project=@. -q -i -- "%~dp0..\bootstrap.jl" -s=true %*
